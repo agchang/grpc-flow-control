@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gradle wrapper:*)",
+      "Bash(JAVA_HOME=/Users/agc/Library/Java/JavaVirtualMachines/ms-17.0.16/Contents/Home ./gradlew classes:*)"
+    ]
+  }
+}
